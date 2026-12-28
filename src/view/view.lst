@@ -1,0 +1,8 @@
+view.c
+play.c
+front.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c

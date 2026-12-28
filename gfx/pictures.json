@@ -1,0 +1,138 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x8214",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 1674,
+     "length": 18900
+    }
+   ]
+  },
+  {
+   "name": "loader",
+   "page": 51,
+   "first": "0x5CCB",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 24,
+     "length": 1640
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "tiles",
+   "region": "game",
+   "page": 52,
+   "pages": 2,
+   "pictures": [
+    "tiles"
+   ]
+  },
+  {
+   "name": "cast",
+   "region": "game",
+   "page": 54,
+   "pages": 1,
+   "pictures": [
+    "cast"
+   ]
+  },
+  {
+   "name": "loader",
+   "region": "loader",
+   "page": 55,
+   "pages": 1,
+   "pictures": [
+    "loader"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "common",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "level",
+   "first": 128,
+   "count": 16
+  },
+  {
+   "name": "cast",
+   "first": 0,
+   "count": 128
+  }
+ ],
+ "pictures": [
+  {
+   "id": "tiles/low",
+   "region": "game",
+   "address": "0x84F0",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "common",
+    "level"
+   ]
+  },
+  {
+   "id": "tiles/high",
+   "region": "game",
+   "address": "0x88F0",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 76,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "cast/player",
+   "region": "game",
+   "address": "0x8DF0",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 16,
+   "count": 17,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "cast/hen",
+   "region": "game",
+   "address": "0x9010",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 16,
+   "count": 8,
+   "sets": [
+    "cast"
+   ]
+  },
+  {
+   "id": "loader/font",
+   "region": "loader",
+   "address": "0x5CE3",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 66,
+   "sets": [
+    "common"
+   ]
+  }
+ ],
+ "data": []
+}
