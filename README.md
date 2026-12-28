@@ -6,6 +6,16 @@ A mod for the ZX Spectrum Next of the 1983 Spectrum game Chuckie Egg, by A&F Sof
 
 Collect the twelve eggs of each hen-house. The hens walk the floors and climb the ladders, and a touch costs a life. So does a fall off the bottom, and so does the end of the time. From level 9, the duck is out of its cage.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Chuckie Egg Enhancer](https://spun.nextbestnetwork.com/catalogue/fzb0he). On a Next with SPUN:
+
+```
+.spun get fzb0he
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/fzb0he/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/chuckie_egg](https://www.stalepixels.com/dev/spooge/chuckie_egg/).
+
 ## Start it
 
 Open `ChuckieEgg.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `Chuckie Egg.tap`, beside the NEX. Later runs need no network. You can also put the file there yourself. It must be 20575 bytes with CRC32 `D6B661F3`. The program checks it at each start, and never writes over a file that is on the card.
